@@ -1,0 +1,325 @@
+/* DULCE ENCANTO - PRW 200 */
+
+:root {
+  --rosa: #F8E8E8;
+  --crema: #FFF9F2;
+  --vino: #9C5366;
+  --marron: #49343A;
+  --blanco: #FFFFFF;
+  --gris: #777777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--crema);
+  color: var(--marron);
+  line-height: 1.6;
+}
+
+img { display: block; max-width: 100%; }
+a { text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+
+.contenedor {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Encabezado y navegación */
+.encabezado {
+  background: var(--blanco);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--vino);
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.logo span { color: var(--marron); }
+
+.navegacion ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navegacion a {
+  color: var(--marron);
+  font-weight: bold;
+  transition: color .3s;
+}
+
+.navegacion a:hover { color: var(--vino); }
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--vino);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Inicio */
+.inicio {
+  background: var(--rosa);
+  padding: 80px 0;
+}
+
+.inicio-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.etiqueta {
+  display: inline-block;
+  color: var(--vino);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.inicio-texto h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.inicio-texto p {
+  color: var(--gris);
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+.inicio-imagen img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+/* Botones y secciones */
+.boton, .boton-pedido {
+  display: inline-block;
+  background: var(--vino);
+  color: var(--blanco);
+  padding: 13px 25px;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.boton:hover, .boton-pedido:hover {
+  background: var(--marron);
+  transform: translateY(-3px);
+}
+
+.boton-completo { width: 100%; }
+
+.seccion { padding: 75px 0; }
+
+section h2 {
+  text-align: center;
+  color: var(--vino);
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.texto-seccion {
+  max-width: 750px;
+  margin: 0 auto 35px;
+  text-align: center;
+  color: var(--gris);
+}
+
+.nosotros { text-align: center; }
+.nosotros .texto-seccion { margin-bottom: 0; font-size: 17px; }
+
+/* Productos */
+.productos { background: var(--rosa); }
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.producto {
+  background: var(--blanco);
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0,0,0,.07);
+  transition: .3s;
+}
+
+.producto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.12);
+}
+
+.producto img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.producto-info {
+  padding: 22px;
+  text-align: center;
+}
+
+.producto h3 { font-size: 21px; margin-bottom: 10px; }
+.producto p { color: var(--gris); margin-bottom: 12px; }
+
+.precio {
+  display: block;
+  color: var(--vino);
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.boton-pedido { width: 100%; }
+
+/* Galería */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform .3s;
+}
+
+.galeria-grid img:hover { transform: scale(1.04); }
+
+/* Formulario */
+.pedidos { background: var(--rosa); }
+
+#formulario-pedido {
+  max-width: 650px;
+  margin: auto;
+  padding: 32px;
+  background: var(--blanco);
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.07);
+}
+
+.campo { margin-bottom: 20px; }
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.campo input, .campo select, .campo textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #DDC8CC;
+  border-radius: 8px;
+  outline: none;
+  background: var(--blanco);
+}
+
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+  border-color: var(--vino);
+  box-shadow: 0 0 5px rgba(156,83,102,.2);
+}
+
+#mensaje-formulario {
+  margin-top: 18px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Contacto y pie */
+.contacto { text-align: center; }
+.contacto p { margin: 10px 0; color: var(--gris); }
+
+.pie-pagina {
+  background: var(--marron);
+  color: var(--blanco);
+  text-align: center;
+  padding: 35px 0;
+}
+
+.pie-pagina h3 { font-size: 25px; margin-bottom: 10px; }
+.pie-pagina p { margin: 5px 0; }
+
+/* Adaptación para tablets */
+@media (max-width: 900px) {
+  .navegacion ul { gap: 12px; }
+  .navegacion a { font-size: 14px; }
+  .inicio-texto h1 { font-size: 38px; }
+  .productos-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 650px) {
+  .barra { flex-wrap: wrap; }
+  .logo { font-size: 23px; }
+  .menu-toggle { display: block; }
+
+  .navegacion {
+    display: none;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .navegacion.activo { display: block; }
+  .navegacion ul { flex-direction: column; gap: 0; }
+  .navegacion li { border-top: 1px solid #EEEEEE; }
+
+  .navegacion a {
+    display: block;
+    padding: 12px 5px;
+    font-size: 16px;
+  }
+
+  .inicio { padding: 45px 0; }
+
+  .inicio-contenido {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .inicio-texto h1 { font-size: 35px; }
+  .inicio-imagen img { height: 280px; }
+  .seccion { padding: 55px 0; }
+  section h2 { font-size: 29px; }
+  .productos-grid, .galeria-grid { grid-template-columns: 1fr; }
+  .galeria-grid img { height: 250px; }
+  #formulario-pedido { padding: 22px; }
+}

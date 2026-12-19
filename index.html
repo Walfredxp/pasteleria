@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dulce Encanto: tortas, cupcakes y postres artesanales en Cochabamba.">
+  <title>Dulce Encanto | Repostería</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a href="#inicio" class="logo">Dulce Encanto<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="navegacion" id="navegacion">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#pedidos">Pedidos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inicio" id="inicio">
+      <div class="contenedor inicio-contenido">
+        <div class="inicio-texto">
+          <span class="etiqueta">HECHO CON AMOR</span>
+          <h1>Endulzamos tus momentos especiales</h1>
+          <p>Elaboramos deliciosas tortas, pasteles y postres artesanales con ingredientes de calidad y mucho cariño.</p>
+          <a href="#productos" class="boton">Descubrir productos</a>
+        </div>
+        <div class="inicio-imagen">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000" alt="Torta de chocolate decorada">
+        </div>
+      </div>
+    </section>
+
+    <section class="nosotros seccion" id="nosotros">
+      <div class="contenedor">
+        <span class="etiqueta">NUESTRA HISTORIA</span>
+        <h2>Sobre nosotros</h2>
+        <p class="texto-seccion">Dulce Encanto es una repostería dedicada a la elaboración de productos artesanales. Nuestro propósito es ofrecer dulces de excelente calidad para compartir en cumpleaños, reuniones y ocasiones especiales.</p>
+      </div>
+    </section>
+
+    <section class="productos seccion" id="productos">
+      <div class="contenedor">
+        <span class="etiqueta">NUESTRO CATÁLOGO</span>
+        <h2>Productos destacados</h2>
+        <p class="texto-seccion">Descubre nuestras deliciosas especialidades.</p>
+        <div class="productos-grid">
+          <article class="producto">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Torta de chocolate">
+            <div class="producto-info">
+              <h3>Torta de chocolate</h3>
+              <p>Deliciosa torta con cobertura de chocolate.</p>
+              <span class="precio">Bs. 120</span>
+              <button class="boton-pedido" data-producto="Torta de chocolate">Solicitar pedido</button>
+            </div>
+          </article>
+          <article class="producto">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Cupcakes decorados">
+            <div class="producto-info">
+              <h3>Cupcakes</h3>
+              <p>Pequeños pasteles con decoraciones especiales.</p>
+              <span class="precio">Bs. 15</span>
+              <button class="boton-pedido" data-producto="Cupcakes">Solicitar pedido</button>
+            </div>
+          </article>
+          <article class="producto">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Postres artesanales">
+            <div class="producto-info">
+              <h3>Postres artesanales</h3>
+              <p>Preparaciones dulces para cualquier ocasión.</p>
+              <span class="precio">Bs. 25</span>
+              <button class="boton-pedido" data-producto="Postres artesanales">Solicitar pedido</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="galeria seccion" id="galeria">
+      <div class="contenedor">
+        <span class="etiqueta">NUESTRAS CREACIONES</span>
+        <h2>Galería de productos</h2>
+        <div class="galeria-grid">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600" alt="Pastel decorado">
+          <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=600" alt="Postres dulces">
+          <img src="https://images.unsplash.com/photo-1519869325930-281384150729?w=600" alt="Repostería artesanal">
+        </div>
+      </div>
+    </section>
+
+    <section class="pedidos seccion" id="pedidos">
+      <div class="contenedor">
+        <span class="etiqueta">ESTAMOS PARA ATENDERTE</span>
+        <h2>Realiza tu pedido</h2>
+        <p class="texto-seccion">Completa el formulario para solicitar nuestros productos.</p>
+        <form id="formulario-pedido">
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required minlength="3">
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Tu número de contacto" required>
+          </div>
+          <div class="campo">
+            <label for="producto">Producto</label>
+            <select id="producto" name="producto" required>
+              <option value="">Selecciona un producto</option>
+              <option value="Torta de chocolate">Torta de chocolate</option>
+              <option value="Cupcakes">Cupcakes</option>
+              <option value="Postres artesanales">Postres artesanales</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Detalles del pedido</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe los detalles de tu pedido"></textarea>
+          </div>
+          <button type="submit" class="boton boton-completo">Enviar solicitud</button>
+          <p id="mensaje-formulario" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contacto seccion" id="contacto">
+      <div class="contenedor">
+        <span class="etiqueta">CONTÁCTANOS</span>
+        <h2>Estamos para ayudarte</h2>
+        <p><strong>Negocio:</strong> Dulce Encanto</p>
+        <p><strong>Ubicación:</strong> Cochabamba, Bolivia</p>
+        <p><strong>Teléfono:</strong> Por definir</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <h3>Dulce Encanto</h3>
+      <p>Endulzamos tus mejores momentos.</p>
+      <p>&copy; 2026 Dulce Encanto. Todos los derechos reservados.</p>
+      <p>Proyecto académico - PRW 200</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
